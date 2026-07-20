@@ -1,0 +1,6 @@
+{
+  "name": "Offline AI Keyboard Academy",
+  "description": "A fully offline digital musical keyboard academy featuring a guided curriculum, interactive virtual keyboard, scale and chord academies, music theory, rhythm training, ear training, worship song library, on-device AI practice coach, and gamified progress tracking.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
